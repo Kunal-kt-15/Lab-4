@@ -1,0 +1,145 @@
+
+=== Running chain 'full_report' (5 steps) on data/students.csv ===
+[Step 1/5] DataPlugin.load_data  (0.003s)
+    -> [{"student_id":101,"name":"Aarav","math":"64","science":65.0,"english":72.0,"history":65.0,"computer_science":...
+[Step 2/5] DataPlugin.validate_and_clean  (0.0108s)
+    -> [{"student_id":101,"name":"Aarav","math":64.0,"science":65.0,"english":72.0,"history":65.0,"computer_science":...
+[Step 3/5] AnalysisPlugin.calculate_marks  (0.0041s)
+    -> [{"student_id":101,"name":"Aarav","math":64,"science":65,"english":72,"history":65,"computer_science":53,"atte...
+[Step 4/5] AnalysisPlugin.assign_grades  (0.0028s)
+    -> [{"student_id":101,"name":"Aarav","math":64,"science":65,"english":72,"history":65,"computer_science":53,"atte...
+[Step 5/5] ReportPlugin.generate_summary  (0.0055s)
+    -> STUDENT PERFORMANCE REPORT ======================================== Students analysed : 38 Class average     :...
+
+--- Cleaning log ---
+  * Rows received: 41
+  * Non-numeric values in 'math' converted to missing: 1
+  * Out-of-range values in 'computer_science' set to missing: 1
+  * Out-of-range values in 'attendance' set to missing: 1
+  * Duplicate student_id rows removed: 1
+  * Rows without a name removed: 1
+  * Rows with no marks at all removed: 1
+  * Missing 'math' filled with median: 1
+  * Missing 'science' filled with median: 1
+  * Missing 'english' filled with median: 1
+  * Missing 'history' filled with median: 1
+  * Missing 'computer_science' filled with median: 1
+  * Missing 'attendance' filled with median: 1
+  * Rows after cleaning: 38
+
+--- Final output ---
+STUDENT PERFORMANCE REPORT
+========================================
+Students analysed : 38
+Class average     : 69.63
+Highest average   : 99.80
+Lowest average    : 8.80
+Pass rate         : 97.4%
+
+Subject averages
+----------------------------------------
+  math             : 70.34
+  science          : 70.47
+  english          : 70.05
+  history          : 70.03
+  computer_science : 67.24
+  Strongest subject: science | Weakest subject: computer_science
+
+Performance categories
+----------------------------------------
+  Distinction  : 7
+  First Class  : 11
+  Second Class : 16
+  Pass         : 3
+  Fail         : 1
+
+Top 3 students
+----------------------------------------
+  #1 Topper X - 99.80 (Distinction)
+  #2 Sneha - 97.40 (Distinction)
+  #3 Tanvi - 92.80 (Distinction)
+
+Attendance risk (<75%): 9 student(s)
+  Kabir - 71%
+  Vihaan - 74%
+  Isha - 69%
+  Arjun - 65%
+  Rahul - 69%
+  Pooja - 63%
+  Varun - 64%
+  Trisha - 64%
+  Struggler Y - 30%
+
+=== Running chain 'outlier_check' (5 steps) on data/students.csv ===
+[Step 1/5] DataPlugin.load_data  (0.0013s)
+    -> [{"student_id":101,"name":"Aarav","math":"64","science":65.0,"english":72.0,"history":65.0,"computer_science":...
+[Step 2/5] DataPlugin.validate_and_clean  (0.0078s)
+    -> [{"student_id":101,"name":"Aarav","math":64.0,"science":65.0,"english":72.0,"history":65.0,"computer_science":...
+[Step 3/5] AnalysisPlugin.calculate_marks  (0.0039s)
+    -> [{"student_id":101,"name":"Aarav","math":64,"science":65,"english":72,"history":65,"computer_science":53,"atte...
+[Step 4/5] AnalysisPlugin.detect_outliers  (0.003s)
+    -> [{"student_id":101,"name":"Aarav","math":64,"science":65,"english":72,"history":65,"computer_science":53,"atte...
+[Step 5/5] ReportPlugin.generate_summary  (0.0053s)
+    -> STUDENT PERFORMANCE REPORT ======================================== Students analysed : 38 Class average     :...
+
+--- Cleaning log ---
+  * Rows received: 41
+  * Non-numeric values in 'math' converted to missing: 1
+  * Out-of-range values in 'computer_science' set to missing: 1
+  * Out-of-range values in 'attendance' set to missing: 1
+  * Duplicate student_id rows removed: 1
+  * Rows without a name removed: 1
+  * Rows with no marks at all removed: 1
+  * Missing 'math' filled with median: 1
+  * Missing 'science' filled with median: 1
+  * Missing 'english' filled with median: 1
+  * Missing 'history' filled with median: 1
+  * Missing 'computer_science' filled with median: 1
+  * Missing 'attendance' filled with median: 1
+  * Rows after cleaning: 38
+
+--- Final output ---
+STUDENT PERFORMANCE REPORT
+========================================
+Students analysed : 38
+Class average     : 69.63
+Highest average   : 99.80
+Lowest average    : 8.80
+Pass rate         : 97.4%
+
+Subject averages
+----------------------------------------
+  math             : 70.34
+  science          : 70.47
+  english          : 70.05
+  history          : 70.03
+  computer_science : 67.24
+  Strongest subject: science | Weakest subject: computer_science
+
+Performance categories
+----------------------------------------
+  Distinction  : 7
+  First Class  : 11
+  Second Class : 16
+  Pass         : 3
+  Fail         : 1
+
+Top 3 students
+----------------------------------------
+  #1 Topper X - 99.80 (Distinction)
+  #2 Sneha - 97.40 (Distinction)
+  #3 Tanvi - 92.80 (Distinction)
+
+Attendance risk (<75%): 9 student(s)
+  Kabir - 71%
+  Vihaan - 74%
+  Isha - 69%
+  Arjun - 65%
+  Rahul - 69%
+  Pooja - 63%
+  Varun - 64%
+  Trisha - 64%
+  Struggler Y - 30%
+
+Outliers (IQR rule): 1 student(s)
+  Struggler Y - average 8.80

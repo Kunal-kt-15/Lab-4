@@ -1,0 +1,5 @@
+
+=== Running chain 'full_report' (5 steps) on data/missing.csv ===
+Function failed. Error type: DataValidationError.
+Something went wrong in function invocation. During function invocation: 'DataPlugin-load_data'. Error description: 'File not found: data/missing.csv'
+[ERROR] Chain 'full_report' failed at step 1: DataValidationError: File not found: data/missing.csv

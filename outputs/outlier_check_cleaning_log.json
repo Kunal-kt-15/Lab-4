@@ -1,0 +1,16 @@
+[
+  "Rows received: 41",
+  "Non-numeric values in 'math' converted to missing: 1",
+  "Out-of-range values in 'computer_science' set to missing: 1",
+  "Out-of-range values in 'attendance' set to missing: 1",
+  "Duplicate student_id rows removed: 1",
+  "Rows without a name removed: 1",
+  "Rows with no marks at all removed: 1",
+  "Missing 'math' filled with median: 1",
+  "Missing 'science' filled with median: 1",
+  "Missing 'english' filled with median: 1",
+  "Missing 'history' filled with median: 1",
+  "Missing 'computer_science' filled with median: 1",
+  "Missing 'attendance' filled with median: 1",
+  "Rows after cleaning: 38"
+]

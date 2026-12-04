@@ -1,0 +1,34 @@
+STUDENT PERFORMANCE REPORT
+========================================
+Students analysed : 5
+Class average     : 63.00
+Highest average   : 87.80
+Lowest average    : 33.20
+Pass rate         : 80.0%
+
+Subject averages
+----------------------------------------
+  math             : 61.20
+  science          : 64.20
+  english          : 60.40
+  history          : 59.60
+  computer_science : 69.60
+  Strongest subject: computer_science | Weakest subject: history
+
+Performance categories
+----------------------------------------
+  Distinction  : 1
+  First Class  : 1
+  Second Class : 1
+  Pass         : 1
+  Fail         : 1
+
+Top 3 students
+----------------------------------------
+  #1 Asha - 87.80 (Distinction)
+  #2 Esha - 78.00 (First Class)
+  #3 Bilal - 65.00 (Second Class)
+
+Attendance risk (<75%): 2 student(s)
+  Chitra - 70%
+  Dinesh - 60%

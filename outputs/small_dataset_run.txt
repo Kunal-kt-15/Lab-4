@@ -1,0 +1,52 @@
+
+=== Running chain 'full_report' (5 steps) on data/students_small.csv ===
+[Step 1/5] DataPlugin.load_data  (0.0029s)
+    -> [{"student_id":1,"name":"Asha","math":88,"science":92,"english":85,"history":79,"computer_science":95,"attenda...
+[Step 2/5] DataPlugin.validate_and_clean  (0.0084s)
+    -> [{"student_id":1,"name":"Asha","math":88,"science":92,"english":85,"history":79,"computer_science":95,"attenda...
+[Step 3/5] AnalysisPlugin.calculate_marks  (0.0038s)
+    -> [{"student_id":1,"name":"Asha","math":88,"science":92,"english":85,"history":79,"computer_science":95,"attenda...
+[Step 4/5] AnalysisPlugin.assign_grades  (0.0028s)
+    -> [{"student_id":1,"name":"Asha","math":88,"science":92,"english":85,"history":79,"computer_science":95,"attenda...
+[Step 5/5] ReportPlugin.generate_summary  (0.0053s)
+    -> STUDENT PERFORMANCE REPORT ======================================== Students analysed : 5 Class average     : ...
+
+--- Cleaning log ---
+  * Rows received: 5
+  * Rows after cleaning: 5
+
+--- Final output ---
+STUDENT PERFORMANCE REPORT
+========================================
+Students analysed : 5
+Class average     : 63.00
+Highest average   : 87.80
+Lowest average    : 33.20
+Pass rate         : 80.0%
+
+Subject averages
+----------------------------------------
+  math             : 61.20
+  science          : 64.20
+  english          : 60.40
+  history          : 59.60
+  computer_science : 69.60
+  Strongest subject: computer_science | Weakest subject: history
+
+Performance categories
+----------------------------------------
+  Distinction  : 1
+  First Class  : 1
+  Second Class : 1
+  Pass         : 1
+  Fail         : 1
+
+Top 3 students
+----------------------------------------
+  #1 Asha - 87.80 (Distinction)
+  #2 Esha - 78.00 (First Class)
+  #3 Bilal - 65.00 (Second Class)
+
+Attendance risk (<75%): 2 student(s)
+  Chitra - 70%
+  Dinesh - 60%

@@ -1,0 +1,30 @@
+test_chain_cleans_dirty_data (test_workflow.ChainTests.test_chain_cleans_dirty_data) ... ok
+test_full_chain_on_clean_data (test_workflow.ChainTests.test_full_chain_on_clean_data) ... ok
+test_intermediate_files_saved (test_workflow.ChainTests.test_intermediate_files_saved) ... ok
+test_outlier_chain_flags_extreme_students (test_workflow.ChainTests.test_outlier_chain_flags_extreme_students) ... ok
+test_bad_json_between_steps (test_workflow.ErrorHandlingTests.test_bad_json_between_steps) ... Function failed. Error type: DataValidationError.
+Something went wrong in function invocation. During function invocation: 'AnalysisPlugin-calculate_marks'. Error description: 'Input is not valid JSON records: Unexpected character found when decoding 'null''
+ok
+test_empty_csv (test_workflow.ErrorHandlingTests.test_empty_csv) ... Function failed. Error type: DataValidationError.
+Something went wrong in function invocation. During function invocation: 'DataPlugin-load_data'. Error description: 'The CSV file contains no rows.'
+ok
+test_empty_path (test_workflow.ErrorHandlingTests.test_empty_path) ... ok
+test_missing_columns (test_workflow.ErrorHandlingTests.test_missing_columns) ... Function failed. Error type: DataValidationError.
+Something went wrong in function invocation. During function invocation: 'DataPlugin-load_data'. Error description: 'Missing required column(s): science, english, history, computer_science, attendance'
+ok
+test_missing_file (test_workflow.ErrorHandlingTests.test_missing_file) ... Function failed. Error type: DataValidationError.
+Something went wrong in function invocation. During function invocation: 'DataPlugin-load_data'. Error description: 'File not found: /home/claude/Lab04-SemanticKernel-FunctionChains/data/nope.csv'
+ok
+test_unknown_chain (test_workflow.ErrorHandlingTests.test_unknown_chain) ... ok
+test_unknown_function (test_workflow.ErrorHandlingTests.test_unknown_function) ... ok
+test_wrong_extension (test_workflow.ErrorHandlingTests.test_wrong_extension) ... Function failed. Error type: DataValidationError.
+Something went wrong in function invocation. During function invocation: 'DataPlugin-load_data'. Error description: 'Only .csv files are supported (got 'notes.txt').'
+ok
+test_calculate_marks_adds_average_and_rank (test_workflow.IndividualFunctionTests.test_calculate_marks_adds_average_and_rank) ... ok
+test_grade_categories (test_workflow.IndividualFunctionTests.test_grade_categories) ... ok
+test_load_data_returns_json_records (test_workflow.IndividualFunctionTests.test_load_data_returns_json_records) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.114s
+
+OK
